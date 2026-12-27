@@ -1,13 +1,4 @@
-/*=========================================================
-                PORTFOLIO JAVASCRIPT
-                Part 1
-=========================================================*/
-
 "use strict";
-
-/*=========================================================
-                    SELECT ELEMENTS
-=========================================================*/
 
 const menu = document.getElementById("menu");
 const navLinks = document.querySelector(".nav-links");
@@ -17,10 +8,6 @@ const header = document.querySelector("header");
 const navbar = document.querySelector(".navbar");
 
 const scrollTopBtn = document.getElementById("scrollTop");
-
-/*=========================================================
-                    MOBILE MENU
-=========================================================*/
 
 if(menu){
 
@@ -46,10 +33,6 @@ if(menu){
 
 }
 
-/*=========================================================
-                CLOSE MENU AFTER CLICK
-=========================================================*/
-
 navItems.forEach(link=>{
 
     link.addEventListener("click",()=>{
@@ -64,10 +47,6 @@ navItems.forEach(link=>{
     });
 
 });
-
-/*=========================================================
-                STICKY NAVBAR
-=========================================================*/
 
 window.addEventListener("scroll",()=>{
 
@@ -85,10 +64,6 @@ window.addEventListener("scroll",()=>{
     }
 
 });
-
-/*=========================================================
-                SCROLL TO TOP
-=========================================================*/
 
 window.addEventListener("scroll",()=>{
 
@@ -115,10 +90,6 @@ scrollTopBtn.addEventListener("click",()=>{
     });
 
 });
-
-/*=========================================================
-                ACTIVE NAVIGATION
-=========================================================*/
 
 const sections=document.querySelectorAll("section");
 
@@ -154,10 +125,6 @@ window.addEventListener("scroll",()=>{
 
 });
 
-/*=========================================================
-                SMOOTH SCROLL
-=========================================================*/
-
 navItems.forEach(link=>{
 
     link.addEventListener("click",(e)=>{
@@ -179,10 +146,6 @@ navItems.forEach(link=>{
     });
 
 });
-
-/*=========================================================
-                BUTTON SCROLL
-=========================================================*/
 
 document.querySelectorAll(".btn").forEach(button=>{
 
@@ -211,16 +174,6 @@ document.querySelectorAll(".btn").forEach(button=>{
     }
 
 });
-
-/*=========================================================
-                END OF PART 1
-=========================================================*/
-/*=========================================================
-                PART 2
-                ANIMATIONS & EFFECTS
-=========================================================*/
-
-/* Fade animation when elements become visible */
 
 const observer = new IntersectionObserver((entries) => {
 
@@ -254,11 +207,6 @@ document.querySelectorAll(
 
 });
 
-
-/*=========================================================
-                PROFILE IMAGE TILT
-=========================================================*/
-
 const profile=document.querySelector(".profile-card");
 
 if(profile){
@@ -287,11 +235,6 @@ profile.style.transform="rotateX(0) rotateY(0)";
 });
 
 }
-
-
-/*=========================================================
-                BUTTON RIPPLE
-=========================================================*/
 
 document.querySelectorAll(".btn").forEach(btn=>{
 
@@ -325,11 +268,6 @@ ripple.remove();
 
 });
 
-
-/*=========================================================
-                CURRENT YEAR
-=========================================================*/
-
 const year=document.querySelector(".copyright");
 
 if(year){
@@ -337,17 +275,7 @@ if(year){
 year.innerHTML=
 `© ${new Date().getFullYear()} Afshal. All Rights Reserved.`;
 
-}
-/*=========================================================
-                PART 3
-        FINAL EFFECTS & OPTIMIZATION
-=========================================================*/
-
 "use strict";
-
-/*=========================================================
-                PRELOADER (OPTIONAL)
-=========================================================*/
 
 const preloader = document.querySelector(".preloader");
 
@@ -366,10 +294,6 @@ window.addEventListener("load", () => {
     }
 
 });
-
-/*=========================================================
-            REVEAL ELEMENTS ON SCROLL
-=========================================================*/
 
 const revealElements = document.querySelectorAll(
 ".about-content,.timeline-card,.skill-category,.project-card,.certificate-card,.contact-info,.contact-form"
@@ -399,10 +323,6 @@ revealElements.forEach((el) => {
 
 });
 
-/*=========================================================
-            PARALLAX BACKGROUND
-=========================================================*/
-
 window.addEventListener("scroll", () => {
 
     const value = window.scrollY;
@@ -410,10 +330,6 @@ window.addEventListener("scroll", () => {
     document.body.style.backgroundPositionY = value * 0.15 + "px";
 
 });
-
-/*=========================================================
-            IMAGE HOVER EFFECT
-=========================================================*/
 
 const images = document.querySelectorAll("img");
 
@@ -435,19 +351,11 @@ images.forEach((img) => {
 
 });
 
-/*=========================================================
-            DISABLE RIGHT CLICK
-=========================================================*/
-
 document.addEventListener("contextmenu", (e) => {
 
     e.preventDefault();
 
 });
-
-/*=========================================================
-            KEYBOARD SHORTCUT
-=========================================================*/
 
 document.addEventListener("keydown", (e) => {
 
@@ -465,26 +373,14 @@ document.addEventListener("keydown", (e) => {
 
 });
 
-/*=========================================================
-            PERFORMANCE
-=========================================================*/
-
 window.addEventListener("resize", () => {
 
     document.body.classList.remove("menu-open");
 
 });
 
-/*=========================================================
-            CONSOLE MESSAGE
-=========================================================*/
-
 console.log("%cWelcome to Afshal Portfolio 🚀",
 "color:#00e5ff;font-size:20px;font-weight:bold;");
 
 console.log("%cDesigned with HTML • CSS • JavaScript",
 "color:#ffffff;font-size:14px;");
-
-/*=========================================================
-                END OF SCRIPT
-=========================================================*/
